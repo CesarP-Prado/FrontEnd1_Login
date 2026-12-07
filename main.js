@@ -1,4 +1,3 @@
-import './style.css';
 import { login, obtenerPerfil, logout } from './auth.js';
 
 // Referencias a los elementos del DOM en tu index.html
